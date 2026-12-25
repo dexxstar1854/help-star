@@ -1,0 +1,8 @@
+{
+  "name": "",
+  "model": "vosk-model-small-en-us-0.15",
+  "init-push": true,
+  "speech-mode": false,
+  "speech-rate": 200,
+  "speech-volume": 1
+}
